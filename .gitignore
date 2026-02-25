@@ -49,3 +49,12 @@ VISUAL_IMPROVEMENTS.md
 TEST_RESULTS.md
 test.sh
 test-ui.sh
+
+# Kiro/Claude internal files
+.kiro/
+.claude/
+.shared/
+.agent/
+*.log
+/tmp/
+
